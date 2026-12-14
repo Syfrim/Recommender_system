@@ -1,0 +1,1 @@
+Purpose of this folder is to Load source data, build schemas, sample users and create splits

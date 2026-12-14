@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "modalities": ["image", "text", "combined"],
+  "history_weightings": ["uniform", "recency"],
+  "half_life_days": 14.0,
+  "image_weight": 0.5,
+  "fallback_window_days": 28,
+  "sparse_history_max_items": 5,
+  "hypothesis": "Visual features may improve purchase retrieval for customers with 1-5 historical products; text may help when images are missing. Any improvement must be measured against recent popularity on C."
+}

@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "popularity_windows": [7, 28],
+  "fallback_window_days": 28,
+  "category_window_days": 28,
+  "cooccurrence": {
+    "neighbors_per_item": 50
+  },
+  "bpr": {
+    "embedding_dim": 32,
+    "batch_size": 256,
+    "epochs": 10,
+    "learning_rate": 0.001,
+    "l2": 0.0001,
+    "seed": 42,
+    "device": "cpu",
+    "num_threads": 2
+  },
+  "error_analysis": {
+    "successes": 10,
+    "failures": 10
+  }
+}

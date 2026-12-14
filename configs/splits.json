@@ -1,0 +1,15 @@
+{
+  "data_dir": "data/processed/debug",
+  "benchmark_dir": "data/processed/debug/benchmark",
+  "history_start": "2020-06-01",
+  "retrieval_train_start": "2020-06-29",
+  "retrieval_train_end_exclusive": "2020-08-24",
+  "ranker_train_end_exclusive": "2020-09-07",
+  "validation_end_exclusive": "2020-09-14",
+  "test_end_exclusive": "2020-09-21",
+  "target_days": 7,
+  "candidate_count": 100,
+  "recommendation_count": 10,
+  "repeat_purchases_allowed": true,
+  "sampling_seed": 42
+}
